@@ -64,3 +64,5 @@ you'd have the structure:
 </pre>
 
 In theory, there's logic to control what happens when the next control is added to a region --- e.g. the second control added to the *right* or *bottom* would be inserted before the first element (e.g. adding `B` to `A` gives `B A`).
+
+`Reader` only creates `<div>`s and adds them to containers; it is assumed that style rules would deal with what `left` vs. `right` actually means.
