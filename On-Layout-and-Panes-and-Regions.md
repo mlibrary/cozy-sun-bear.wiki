@@ -2,15 +2,15 @@ On initialization, the `Reader` adds the class `cozy-container` to its container
 
 ```html
 <div class="cozy-container">
-  <div class="cozy-top"></div>
-  <div class="cozy-main">
-    <div class="cozy-left"></div>
-    <div class="cozy-book-cover">
-       <div class="cozy-book"></div>
+  <div class="cozy-module-top"></div>
+  <div class="cozy-module-main">
+    <div class="cozy-module-left"></div>
+    <div class="cozy-module-book-cover">
+       <div class="cozy-module-book"></div>
     </div>
-    <div class="cozy-right"></div>
+    <div class="cozy-module-right"></div>
   </div>
-  <div class="cozy-bottom"></div>
+  <div class="cozy-module-bottom"></div>
 </div>
 ```
 
@@ -23,9 +23,9 @@ cozy.control.title({ region: 'top.header.left' }).addTo(reader);
 The *region* string is parsed into a hierarchy of panels; `top.header.left` results in:
 
 ```html
-<div class="cozy-top">
-  <div class="cozy-top-header">
-    <div class="cozy-top-header-left">
+<div class="cozy-module-top">
+  <div class="cozy-panel-header">
+    <div class="cozy-panel-left">
       <div class="cozy-control">
         <!-- control -->
       </div>
@@ -49,28 +49,28 @@ you'd have the structure:
 
 <pre>
 &lt;div class="cozy-container"&gt;
-  &lt;div class="cozy-top"&gt;
-    <strong>&lt;div class="cozy-top-header"&gt;
-      &lt;div class="cozy-top-header-left"&gt;&lt;/div&gt;
+  &lt;div class="cozy-module-top"&gt;
+    &lt;div class="cozy-panel-header"&gt;
+      &lt;div class="cozy-panel-left"&gt;&lt;/div&gt;
     &lt;/div&gt;
-    &lt;div class="cozy-top-toolbar"&gt;
-      &lt;div class="cozy-top-toolbar-left"&gt;&lt;/div&gt;
-      &lt;div class="cozy-top-toolbar-right"&gt;&lt;/div&gt;
-    &lt;/div&gt;</strong>
-  &lt;/div&gt;
-  &lt;div class="cozy-main"&gt;
-    &lt;div class="cozy-left"&gt;
-      <strong>&lt;div class="cozy-left-sidebar"&gt;&lt;/div&gt;</strong>
-    &lt;/div&gt;
-    &lt;div class="cozy-book-cover"&gt;
-       &lt;div class="cozy-book"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class="cozy-right"&gt;
-      <strong>&lt;div class="cozy-right-sidebar"&gt;&lt;/div&gt;</strong>
+    &lt;div class="cozy-panel-toolbar"&gt;
+      &lt;div class="cozy-panel-left"&gt;&lt;/div&gt;
+      &lt;div class="cozy-panel-right"&gt;&lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
-  &lt;div class="cozy-bottom"&gt;
-    <strong>&lt;div class="cozy-bottom-footer"&gt;&lt;/div&gt;</strong>
+  &lt;div class="cozy-module-main"&gt;
+    &lt;div class="cozy-module-left"&gt;
+      &lt;div class="cozy-panel-sidebar"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="cozy-module-book-cover"&gt;
+       &lt;div class="cozy-module-book"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="cozy-module-right"&gt;
+      &lt;div class="cozy-panel-sidebar"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="cozy-module-bottom"&gt;
+    &lt;div class="cozy-panel-footer"&gt;&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
 </pre>
