@@ -11,3 +11,7 @@ $ cd cozy-sun-bear
 
 ## Local EPUB3 Samples
 You can also maintain a locally curated directory of EPUB3 files. Put unpacked EPUBs in a directory called `epub3-local` that is parallel to `cozy-sun-bear` project directory. Like the IDPF EPUB3 samples, the dev server also looks into `books/epub3-local`, which should be a symlink to that locally curated directory.
+
+### HathiTrust Sample
+
+https://drive.google.com/drive/folders/0B0RO2MDUVSekMmhKTnNGUTBsX1k?usp=sharing
