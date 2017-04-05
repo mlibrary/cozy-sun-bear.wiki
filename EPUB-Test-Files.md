@@ -9,4 +9,4 @@ $ git clone https://github.com/IDPF/epub3-samples.git
 $ cd cozy-sun-bear
 ```
 ## Local EPUB3 Samples
-The dev server (./tools/serve) now also looks into books/epub3-local, which should be a symlink to locally curated directory located in the same directory as your epub3-samples clone. You can put unpacked epubs there to use in the "read an epub" example.
+The dev server (`./tools/serve`) now also looks into `books/epub3-local`, which should be a symlink to locally curated directory located in the same directory as your epub3-samples clone. You can put unpacked epubs there to use in the "read an epub" example.
