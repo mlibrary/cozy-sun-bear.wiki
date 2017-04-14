@@ -15,3 +15,7 @@ You can also maintain a locally curated directory of EPUB3 files. Put unpacked E
 ### HathiTrust Sample
 
 https://drive.google.com/drive/folders/0B0RO2MDUVSekMmhKTnNGUTBsX1k?usp=sharing
+
+### UM Press Samples
+
+https://drive.google.com/drive/folders/0B_JnCrIk48N0YUJBOUFkejBjMWc?usp=sharing
