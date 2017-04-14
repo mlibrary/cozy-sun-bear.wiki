@@ -1,7 +1,7 @@
 EPUBs for testing the app are located in the `books` directory.
 
 ## IDPF EPUB3 Samples
-Some of the test EPUBs use the IDPF epub3-samples examples; these are expected to be checked out in a parallel directory  to `cozy-sun-bear`:
+Some of the test EPUBs [use the IDPF epub3-samples examples](https://github.com/IDPF/epub3-samples); these are expected to be checked out in a parallel directory  to `cozy-sun-bear`:
 
 ```
 $ cd .. # if you are in the cozy-sun-bear directory
