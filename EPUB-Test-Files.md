@@ -16,6 +16,6 @@ You can also maintain a locally curated directory of EPUB3 files. Put unpacked E
 
 https://drive.google.com/drive/folders/0B0RO2MDUVSekMmhKTnNGUTBsX1k?usp=sharing
 
-### UM Press Samples
+### U-M Press Samples
 
 https://drive.google.com/drive/folders/0B_JnCrIk48N0YUJBOUFkejBjMWc?usp=sharing
