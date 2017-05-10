@@ -1,4 +1,4 @@
-Welcome to the cozy-sun-bear wiki!
+## Table of Contents
 * [Configuration](Configuration)
 * [EPUB Test Files](EPUB-Test-Files)
 * [On Layout and Panes and Regions](On-Layout-and-Panes-and-Regions)
