@@ -51,11 +51,11 @@ Add custom behavior/functionality to the reader, e.g.
 * `cozy.control.widget.panel`
 
 ```javascript
-            cozy.control.widget.panel({ 
-                region: 'top.toolbar.left',
-                template: `<div class="permalink-label"><span class="u-screenreader">Permalink</span><form><input data-slot="title" type="text" id="permalink" value="" readonly="readonly" onclick="this.select(); document.execCommand('copy');"></form></div>`,
-                data: { title: "https://doi.org/10.3998/fulcrum.12345" }
-            }).addTo(reader);
+cozy.control.widget.panel({ 
+    region: 'top.toolbar.left',
+    template: `<div class="permalink-label"><span class="u-screenreader">Permalink</span><form><input data-slot="title" type="text" id="permalink" value="" readonly="readonly" onclick="this.select(); document.execCommand('copy');"></form></div>`,
+    data: { title: "https://doi.org/10.3998/fulcrum.12345" }
+}).addTo(reader);
 ```
 
 Creates a basic panel. Takes a `region`, `template`, and (optionally) a `data` object. Elements in the template can be tagged with the `data-slot` attribute which refer to a property in the `data` object. In the above example, the `data-slot="title"` in the `<input>` will be filled with the `data.title` value ("https://doi.org/10.3998/fulcrum.12345").
@@ -77,30 +77,30 @@ Creates an interactive button, with the default template `<button data-toggle="b
 The toggle widget can have multiple states, which you can switch between if you supply onclick handlers:
 
 ```javascript
-            cozy.control.widget.toggle({ 
-                region: 'top.header.left',
-                states: [{
-                  stateName: 'back-to-metadata',
-                  icon: null,
-                  className: 'chooser-metadata',
-                  title: 'Metadata',
-                  onClick: function(btn, reader) {
-                    console.log("AHOY CLICK", btn);
-                    alert("Take you back to the metadata page!");
-                    btn.state('back-to-results');
-                  }
-                },
-                {
-                    stateName: 'back-to-results',
-                    icon: null,
-                    className: 'chooser-metadata',
-                    title: 'Results',
-                    onClick: function(btn, reader) {
-                        alert("Take you back to the search results!");
-                        btn.state('back-to-metadata');
-                    }
-                }],
-            }).addTo(reader);
+cozy.control.widget.toggle({ 
+    region: 'top.header.left',
+    states: [{
+      stateName: 'back-to-metadata',
+      icon: null,
+      className: 'chooser-metadata',
+      title: 'Metadata',
+      onClick: function(btn, reader) {
+        console.log("AHOY CLICK", btn);
+        alert("Take you back to the metadata page!");
+        btn.state('back-to-results');
+      }
+    },
+    {
+        stateName: 'back-to-results',
+        icon: null,
+        className: 'chooser-metadata',
+        title: 'Results',
+        onClick: function(btn, reader) {
+            alert("Take you back to the search results!");
+            btn.state('back-to-metadata');
+        }
+    }],
+}).addTo(reader);
 ```
 
 (Currently the toggle widget doesn't have a concrete use case.)
