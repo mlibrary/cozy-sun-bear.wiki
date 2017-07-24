@@ -13,3 +13,16 @@ Then, in `application.js`, add:
 And, if you're incorporating the default cozy-sun-bear styles, in `application.scss`, add:
 
 ```//= require cozy-sun-bear-main```
+
+## Configuring the EPUB engine
+
+In `application.rb`:
+
+```
+module YourApp
+  class Application < Rails::Application
+    config.cozy_epub_engine = 'epubjsv2';
+  end
+end
+```
+
