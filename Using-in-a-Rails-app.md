@@ -26,3 +26,4 @@ module YourApp
 end
 ```
 
+If you change the `cozy_epub_engine` configuration, you need to run `bundle exec rake tmp:cache:clear` for the change to be picked up. Restarting your Rails app is not sufficient.
