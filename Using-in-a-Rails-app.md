@@ -21,7 +21,7 @@ In `application.rb`:
 ```
 module YourApp
   class Application < Rails::Application
-    config.cozy_epub_engine = 'epubjsv2';
+    config.cozy_epub_engine = 'epubjsv2'
   end
 end
 ```
